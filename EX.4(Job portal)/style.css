@@ -1,0 +1,453 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* ==========================
+   HOME PAGE
+========================== */
+
+body{
+
+    background:url("homebg.png") no-repeat center center;
+    background-size:cover;
+    min-height:100vh;
+
+}
+
+.overlay{
+
+    background:rgba(0,0,0,0.55);
+    min-height:100vh;
+
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.logo{
+
+    display:flex;
+    align-items:center;
+
+}
+
+.logo img{
+
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:white;
+    padding:6px;
+    margin-right:15px;
+    box-shadow:0 0 12px rgba(255,255,255,.4);
+
+}
+
+
+.logo-text h2{
+    color:white;
+    font-size:32px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.logo-text p{
+    color:#f0f0f0;
+    font-size:14px;
+    margin-top:3px;
+    font-style:italic;
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+nav a{
+
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    font-size:18px;
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#ffd700;
+
+}
+
+.registerBtn{
+
+    background:#0d6efd;
+    padding:10px 20px;
+    border-radius:25px;
+
+}
+
+.registerBtn:hover{
+
+    background:#084298;
+    color:white;
+
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+    height:75vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+}
+
+.hero-content h1{
+
+    font-size:60px;
+    margin-bottom:20px;
+
+}
+
+.hero-content p{
+
+    font-size:22px;
+    margin-bottom:30px;
+
+}
+
+.hero button{
+
+    padding:14px 35px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.hero button:hover{
+
+    background:#084298;
+    transform:scale(1.05);
+
+}
+
+/* ==========================
+   FEATURES
+========================== */
+
+.features{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    width:280px;
+    background:rgba(255,255,255,.95);
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.25);
+
+}
+
+.card h3{
+
+    color:#0d6efd;
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:#555;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    text-align:center;
+    color:white;
+    padding:20px;
+
+}
+
+/* ==========================
+   LOGIN PAGE
+========================== */
+
+.login-body{
+
+    background:url("loginbg.jpg") no-repeat center center;
+    background-size:cover;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+
+}
+
+.login-box{
+
+    width:400px;
+    background:rgba(255,255,255,.95);
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+
+}
+
+.login-box h2{
+
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:25px;
+
+}
+
+/* ==========================
+   REGISTRATION PAGE
+========================== */
+
+.register-body{
+
+    background:url("reg.avif") no-repeat center center;
+    background-size:cover;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+    padding:30px;
+
+}
+
+.register-container{
+
+    width:500px;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(8px);
+
+    padding:30px;
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+}
+
+.register-container h2{
+
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:20px;
+
+}
+
+/* ==========================
+   FORM
+========================== */
+
+form{
+
+    width:100%;
+
+}
+
+label{
+
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+    color:#333;
+
+}
+
+input{
+
+    width:100%;
+    padding:11px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+    transition:.3s;
+    outline:none;
+
+}
+
+input:focus{
+
+    border-color:#0d6efd;
+    box-shadow:0 0 8px rgba(13,110,253,.3);
+
+}
+
+button{
+
+    width:100%;
+    margin-top:25px;
+    padding:12px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#084298;
+
+}
+
+.error{
+
+    color:red;
+    font-size:13px;
+    margin-top:4px;
+
+}
+
+#successMsg{
+
+    color:green;
+    text-align:center;
+    margin-top:15px;
+    font-weight:bold;
+
+}
+
+.bottom-text{
+
+    text-align:center;
+    margin-top:20px;
+
+}
+
+.bottom-text a{
+
+    color:#0d6efd;
+    text-decoration:none;
+    font-weight:bold;
+
+}
+
+.bottom-text a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+header{
+
+    flex-direction:column;
+    gap:20px;
+
+}
+
+.logo{
+
+    flex-direction:column;
+    text-align:center;
+
+}
+
+.logo img{
+
+    margin-right:0;
+    margin-bottom:10px;
+
+}
+
+.hero-content h1{
+
+    font-size:38px;
+
+}
+
+.hero-content p{
+
+    font-size:18px;
+
+}
+
+.features{
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.register-container,
+.login-box{
+
+    width:95%;
+
+}
+
+nav{
+
+    margin-top:15px;
+
+}
+
+nav a{
+
+    display:inline-block;
+    margin:8px;
+
+}
+
+}

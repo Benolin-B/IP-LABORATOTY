@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Toy World - Shopping Cart</title>
+
+<style>
+
+/* Universal Selector */
+*{
+    margin:10px;
+    padding:5px;
+    font-family:Arial, Helvetica, sans-serif;
+    box-sizing:border-box;
+}
+
+/* Element Selector */
+body{
+    background:url("bg3.jpg");
+background-repeat:no-repeat;
+  background-size:cover;
+    color:black;
+}
+
+/* Heading Selector */
+h2{
+    color:darkred;
+    text-align:center;
+    text-shadow:2px 2px 3px gray;
+}
+
+/* Table Selector */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background-color:white;
+}
+
+/* Descendant Selector */
+table th{
+    background-color:hotpink;
+    color:white;
+    font-size:20px;
+}
+
+/* Descendant Selector */
+table td{
+    border:2px solid deeppink;
+    text-align:center;
+}
+
+/* Input Selector */
+input{
+    padding:8px;
+    border:2px solid purple;
+    border-radius:5px;
+}
+
+/* Fieldset Selector */
+fieldset{
+    border:3px solid purple;
+    border-radius:10px;
+    background-color:white;
+}
+
+/* Legend Selector */
+legend{
+    font-weight:bold;
+    color:darkblue;
+}
+
+/* Button Selector */
+button{
+    background-color:green;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+/* Hover Selector */
+button:hover{
+    background-color:red;
+}
+
+/* Paragraph Selector */
+p{
+    color:darkblue;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section id="shopping-cart">
+
+<h2>Your Shopping Cart</h2>
+
+<table border="1">
+
+<tr>
+<th>Product</th>
+<th>Price</th>
+<th>Quantity</th>
+<th>Total</th>
+<th>Action</th>
+</tr>
+
+<tr>
+
+<td>Barbie Doll</td>
+
+<td>₹500</td>
+
+<td>
+<input type="number" value="1" min="1" max="10">
+</td>
+
+<td>₹500</td>
+
+<td>
+<button>Remove</button>
+</td>
+
+</tr>
+
+</table>
+
+<br>
+
+<p><strong>Subtotal :</strong> ₹500</p>
+
+<p><strong>Shipping :</strong> Free</p>
+
+<h2>Grand Total : ₹500</h2>
+
+</section>
+
+<hr>
+
+<section>
+
+<h2>Secure Payment</h2>
+
+<form>
+
+<fieldset>
+
+<legend>Billing Information</legend>
+
+<p>
+
+<label>Full Name :</label>
+
+<input type="text"
+placeholder="Enter Name"
+required>
+
+</p>
+
+<p>
+
+<label>Email Address :</label>
+
+<input type="email"
+placeholder="Enter Email"
+required>
+
+</p>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+
+<legend>Credit / Debit Card</legend>
+
+<p>
+
+<label>Card Number :</label>
+
+<input type="text"
+maxlength="16"
+placeholder="1234567812345678"
+required>
+
+</p>
+
+<p>
+
+<label>CVV :</label>
+
+<input type="password"
+maxlength="4"
+placeholder="123"
+required>
+
+</p>
+
+</fieldset>
+
+<br>
+
+<center>
+
+<button type="submit">Pay Now</button>
+
+&nbsp;&nbsp;
+
+<a href="product.html">
+<button type="button">Continue Shopping</button>
+</a>
+
+</center>
+
+</form>
+
+</section>
+
+</body>
+</html>

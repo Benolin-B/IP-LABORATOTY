@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML & CSS Online Quiz</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #eff6ff);
+            margin: 0;
+            padding: 0;
+        }
+
+        .home-container {
+            width: 60%;
+            margin: 100px auto;
+            background-color: white;
+            padding: 50px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            color: #1e3a8a;
+            font-size: 36px;
+        }
+
+        .subtitle {
+            color: #555;
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .info {
+            background-color: #eff6ff;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 25px 0;
+            line-height: 1.8;
+        }
+
+        .start-btn {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        .start-btn:hover {
+            background-color: #172554;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="home-container">
+
+        <h1>HTML & CSS Online Quiz</h1>
+
+        <p class="subtitle">
+            Test Your Knowledge of HTML5 and CSS
+        </p>
+
+        <div class="info">
+
+            <p><b>Subject:</b> Web Technology</p>
+
+            <p><b>Topics:</b> HTML and CSS Basics</p>
+
+            <p><b>Total Questions:</b> 10</p>
+
+            <p><b>Question Type:</b> Multiple Choice Questions</p>
+
+        </div>
+
+        <p>
+            Enter your details on the next page and answer all
+            the questions.
+        </p>
+
+        <br>
+
+        <form action="quiz.html" method="get">
+
+            <input
+                type="submit"
+                value="Start Quiz"
+                class="start-btn"
+            >
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

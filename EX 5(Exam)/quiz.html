@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>HTML & CSS Quiz</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef3f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .quiz-container {
+            width: 75%;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a8a;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #1e3a8a;
+        }
+
+        /* Student Details */
+
+        .student-details {
+            background-color: #eff6ff;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .student-details label {
+            display: block;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        .student-details input,
+        .student-details select {
+
+            width: 100%;
+
+            padding: 11px;
+
+            margin-top: 7px;
+
+            border: 1px solid #aaa;
+
+            border-radius: 5px;
+
+            font-size: 15px;
+        }
+
+
+        /* Questions */
+
+        .question {
+
+            background-color: #f8fafc;
+
+            padding: 20px;
+
+            margin-bottom: 20px;
+
+            border-left: 5px solid #1e3a8a;
+
+            border-radius: 7px;
+        }
+
+        .question p {
+
+            font-size: 17px;
+
+            font-weight: bold;
+
+            color: #222;
+
+        }
+
+        .question label {
+
+            display: block;
+
+            margin: 12px 5px;
+
+            cursor: pointer;
+
+            font-size: 16px;
+        }
+
+        .question input[type="radio"] {
+
+            margin-right: 8px;
+
+        }
+
+
+        /* Submit Button */
+
+        .submit-btn {
+
+            display: block;
+
+            margin: 30px auto;
+
+            padding: 14px 40px;
+
+            background-color: #1e3a8a;
+
+            color: white;
+
+            border: none;
+
+            border-radius: 7px;
+
+            font-size: 18px;
+
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+
+            background-color: #172554;
+
+        }
+
+
+        /* Result */
+
+        #result {
+
+            text-align: center;
+
+            font-size: 22px;
+
+            font-weight: bold;
+
+            margin-top: 25px;
+
+            padding: 20px;
+
+            border-radius: 8px;
+
+        }
+
+
+        /* Home Button */
+
+        .home-btn {
+
+            display: block;
+
+            margin: 15px auto;
+
+            padding: 10px 25px;
+
+            background-color: #64748b;
+
+            color: white;
+
+            border: none;
+
+            border-radius: 6px;
+
+            cursor: pointer;
+
+        }
+
+        .home-btn:hover {
+
+            background-color: #475569;
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="quiz-container">
+
+
+    <h1>HTML & CSS Online Quiz</h1>
+
+
+    <form id="quizForm">
+
+
+        <!-- ========================= -->
+        <!-- STUDENT DETAILS -->
+        <!-- ========================= -->
+
+
+        <div class="student-details">
+
+            <h2>Student Details</h2>
+
+
+            <label for="username">
+                Name:
+            </label>
+
+            <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter your name"
+                required
+            >
+
+
+            <label for="rollno">
+                Roll No:
+            </label>
+
+            <input
+                type="text"
+                id="rollno"
+                name="rollno"
+                placeholder="Enter your roll number"
+                required
+            >
+
+
+            <label for="department">
+                Department:
+            </label>
+
+            <select
+                id="department"
+                name="department"
+                required
+            >
+
+                <option value="">
+                    -- Select Department --
+                </option>
+
+                <option value="CSE">
+                    Computer Science and Engineering
+                </option>
+
+                <option value="IT">
+                    Information Technology
+                </option>
+
+                <option value="ECE">
+                    Electronics and Communication Engineering
+                </option>
+
+                <option value="EEE">
+                    Electrical and Electronics Engineering
+                </option>
+
+                <option value="MECH">
+                    Mechanical Engineering
+                </option>
+
+                <option value="CIVIL">
+                    Civil Engineering
+                </option>
+
+            </select>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- QUESTION 1 -->
+        <!-- ========================= -->
+
+
+        <div class="question">
+
+            <p>
+                1. What does HTML stand for?
+            </p>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q1"
+                    value="Hyper Text Markup Language"
+                    required
+                >
+
+                Hyper Text Markup Language
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q1"
+                    value="High Text Machine Language"
+                >
+
+                High Text Machine Language
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q1"
+                    value="Hyperlink Text Markup Language"
+                >
+
+                Hyperlink Text Markup Language
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q1"
+                    value="Home Tool Markup Language"
+                >
+
+                Home Tool Markup Language
+
+            </label>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- QUESTION 2 -->
+        <!-- ========================= -->
+
+
+        <div class="question">
+
+            <p>
+                2. Which HTML tag is used to create a hyperlink?
+            </p>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q2"
+                    value="a"
+                    required
+                >
+
+                &lt;a&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q2"
+                    value="link"
+                >
+
+                &lt;link&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q2"
+                    value="href"
+                >
+
+                &lt;href&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q2"
+                    value="url"
+                >
+
+                &lt;url&gt;
+
+            </label>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- QUESTION 3 -->
+        <!-- ========================= -->
+
+
+        <div class="question">
+
+            <p>
+                3. Which HTML tag is used to insert an image?
+            </p>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q3"
+                    value="img"
+                    required
+                >
+
+                &lt;img&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q3"
+                    value="image"
+                >
+
+                &lt;image&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q3"
+                    value="pic"
+                >
+
+                &lt;pic&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q3"
+                    value="src"
+                >
+
+                &lt;src&gt;
+
+            </label>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- QUESTION 4 -->
+        <!-- ========================= -->
+
+
+        <div class="question">
+
+            <p>
+                4. Which HTML tag is used to create the largest heading?
+            </p>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q4"
+                    value="h1"
+                    required
+                >
+
+                &lt;h1&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q4"
+                    value="h6"
+                >
+
+                &lt;h6&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q4"
+                    value="heading"
+                >
+
+                &lt;heading&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q4"
+                    value="head"
+                >
+
+                &lt;head&gt;
+
+            </label>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- QUESTION 5 -->
+        <!-- ========================= -->
+
+
+        <div class="question">
+
+            <p>
+                5. What does CSS stand for?
+            </p>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q5"
+                    value="Cascading Style Sheets"
+                    required
+                >
+
+                Cascading Style Sheets
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q5"
+                    value="Computer Style Sheets"
+                >
+
+                Computer Style Sheets
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q5"
+                    value="Creative Style System"
+                >
+
+                Creative Style System
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q5"
+                    value="Colorful Style Sheets"
+                >
+
+                Colorful Style Sheets
+
+            </label>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- QUESTION 6 -->
+        <!-- ========================= -->
+
+
+        <div class="question">
+
+            <p>
+                6. Which CSS property is used to change the text color?
+            </p>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q6"
+                    value="color"
+                    required
+                >
+
+                color
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q6"
+                    value="text-color"
+                >
+
+                text-color
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q6"
+                    value="font-color"
+                >
+
+                font-color
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q6"
+                    value="background-color"
+                >
+
+                background-color
+
+            </label>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- QUESTION 7 -->
+        <!-- ========================= -->
+
+
+        <div class="question">
+
+            <p>
+                7. Which CSS property is used to change the background color?
+            </p>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q7"
+                    value="background-color"
+                    required
+                >
+
+                background-color
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q7"
+                    value="color"
+                >
+
+                color
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q7"
+                    value="bgcolor"
+                >
+
+                bgcolor
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q7"
+                    value="background"
+                >
+
+                background
+
+            </label>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- QUESTION 8 -->
+        <!-- ========================= -->
+
+
+        <div class="question">
+
+            <p>
+                8. Which CSS property is used to change the font size?
+            </p>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q8"
+                    value="font-size"
+                    required
+                >
+
+                font-size
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q8"
+                    value="text-size"
+                >
+
+                text-size
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q8"
+                    value="font-style"
+                >
+
+                font-style
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q8"
+                    value="size"
+                >
+
+                size
+
+            </label>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- QUESTION 9 -->
+        <!-- ========================= -->
+
+
+        <div class="question">
+
+            <p>
+                9. Which type of CSS is written inside the &lt;style&gt; tag?
+            </p>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q9"
+                    value="Internal CSS"
+                    required
+                >
+
+                Internal CSS
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q9"
+                    value="Inline CSS"
+                >
+
+                Inline CSS
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q9"
+                    value="External CSS"
+                >
+
+                External CSS
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q9"
+                    value="Embedded HTML"
+                >
+
+                Embedded HTML
+
+            </label>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- QUESTION 10 -->
+        <!-- ========================= -->
+
+
+        <div class="question">
+
+            <p>
+                10. Which HTML element is used to create an unordered list?
+            </p>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q10"
+                    value="ul"
+                    required
+                >
+
+                &lt;ul&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q10"
+                    value="ol"
+                >
+
+                &lt;ol&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q10"
+                    value="li"
+                >
+
+                &lt;li&gt;
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="q10"
+                    value="list"
+                >
+
+                &lt;list&gt;
+
+            </label>
+
+        </div>
+
+
+
+        <!-- SUBMIT -->
+
+        <input
+            type="submit"
+            value="Submit Quiz"
+            class="submit-btn"
+        >
+
+
+    </form>
+
+
+    <!-- RESULT -->
+
+    <div id="result"></div>
+
+
+    <button
+        class="home-btn"
+        onclick="window.location.href='index.html'"
+    >
+        Back to Home
+    </button>
+
+
+</div>
+
+
+
+<script>
+
+    document
+        .getElementById("quizForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+
+            // Correct answers
+
+            let answers = {
+
+                q1: "Hyper Text Markup Language",
+
+                q2: "a",
+
+                q3: "img",
+
+                q4: "h1",
+
+                q5: "Cascading Style Sheets",
+
+                q6: "color",
+
+                q7: "background-color",
+
+                q8: "font-size",
+
+                q9: "Internal CSS",
+
+                q10: "ul"
+
+            };
+
+
+            let score = 0;
+
+
+            // Check answers
+
+            for (let question in answers) {
+
+                let selected =
+                    document.querySelector(
+                        'input[name="' +
+                        question +
+                        '"]:checked'
+                    );
+
+
+                if (
+                    selected &&
+                    selected.value === answers[question]
+                ) {
+
+                    score++;
+
+                }
+
+            }
+
+
+            // Get student details
+
+            let name =
+                document.getElementById("username").value;
+
+            let rollno =
+                document.getElementById("rollno").value;
+
+            let department =
+                document.getElementById("department").value;
+
+
+            // Display result
+
+            let result =
+                document.getElementById("result");
+
+
+            result.innerHTML =
+
+                "<h2>Quiz Result</h2>" +
+
+                "<p>Student Name: " +
+                name +
+                "</p>" +
+
+                "<p>Roll No: " +
+                rollno +
+                "</p>" +
+
+                "<p>Department: " +
+                department +
+                "</p>" +
+
+                "<p>Your Score: " +
+                score +
+                " / 10</p>";
+
+
+            result.style.backgroundColor = "#dcfce7";
+
+            result.style.color = "#166534";
+
+
+            // Scroll to result
+
+            result.scrollIntoView({
+                behavior: "smooth"
+            });
+
+        });
+
+</script>
+
+
+</body>
+
+</html>
